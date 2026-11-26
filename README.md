@@ -81,7 +81,7 @@ São 12 packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso l
 | Town 64 | 63 prédios, lojas, concessionárias e peças de parque de apoio | [baixar](https://kkyqr.itch.io/scitizia-town-64) | [repo](https://github.com/kayquer/scitizia-cidade-64) | — |
 | Nature 64 | 57 árvores, pedras, sítio, vilarejo, pontes e pórticos | [baixar](https://kkyqr.itch.io/scitizia-nature-64) | [repo](https://github.com/kayquer/scitizia-natureza-64) | — |
 | Parts 64 | 190 peças de carro, do original de fábrica à preparação de rali | [baixar](https://kkyqr.itch.io/scitizia-parts-64) | [repo](https://github.com/kayquer/scitizia-pecas-64) | — |
-| Landmarks 64 | 17 monumentos do Brasil, das cinco regiões | [baixar](https://kkyqr.itch.io/scitizia-landmarks-64) | [repo](https://github.com/kayquer/scitizia-monumentos-64) | — |
+| Brazil Landmarks | 31 monumentos do Brasil, pelo menos seis por região | [baixar](https://kkyqr.itch.io/scitizia-landmarks-64) | [repo](https://github.com/kayquer/scitizia-monumentos-64) | — |
 
 ## 🛠️ Stack
 

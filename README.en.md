@@ -81,7 +81,7 @@ The classic Battleship game written in C.
 | Town 64 | 63 buildings, shops, car dealerships and service park pieces | [download](https://kkyqr.itch.io/scitizia-town-64) | [repo](https://github.com/kayquer/scitizia-cidade-64) | — |
 | Nature 64 | 57 trees, rocks, farm buildings, village, bridges and gantries | [download](https://kkyqr.itch.io/scitizia-nature-64) | [repo](https://github.com/kayquer/scitizia-natureza-64) | — |
 | Parts 64 | 190 car parts, from stock to full rally build | [download](https://kkyqr.itch.io/scitizia-parts-64) | [repo](https://github.com/kayquer/scitizia-pecas-64) | — |
-| Landmarks 64 | 17 Brazilian landmarks from all five regions | [download](https://kkyqr.itch.io/scitizia-landmarks-64) | [repo](https://github.com/kayquer/scitizia-monumentos-64) | — |
+| Brazil Landmarks | 31 Brazilian landmarks, at least six per region | [download](https://kkyqr.itch.io/scitizia-landmarks-64) | [repo](https://github.com/kayquer/scitizia-monumentos-64) | — |
 
 ## 🛠️ Stack
 
