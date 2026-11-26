@@ -1,5 +1,7 @@
 # Kayque 👋
 
+🇧🇷 Português · **🇬🇧 [Read in English](README.en.md)**
+
 ## Resumo
 
 Escrevo código desde 2002, quando tinha 11 anos, e trabalho com isso desde 2013. Sou **Gerente de Tecnologia da Informação** na ImobiBrasil desde 2018. Lá cuido do CRM imobiliário de ponta a ponta: backend em PHP, TypeScript e MySQL, app em Flutter e a infraestrutura com CI/CD.
