@@ -1,16 +1,38 @@
 # Kayque 👋
 
+## Resumo
+
 Escrevo código desde 2002, quando tinha 11 anos, e trabalho com isso desde 2013. Sou **Gerente de Tecnologia da Informação** na ImobiBrasil desde 2018. Lá cuido do CRM imobiliário de ponta a ponta: backend em PHP e MySQL, app em Flutter e a infraestrutura.
 
-Fora do trabalho, escrevo skills para o Claude Code que revisam texto em português e conferem citações ABNT, faço um jogo educativo sobre água no mestrado e publico packs de modelos 3D low poly gratuitos no [itch.io](https://kkyqr.itch.io).
+Fora do trabalho, escrevo skills para o Claude Code que revisam texto em português e conferem citações ABNT, e faço um jogo educativo sobre água no mestrado da Unesp.
+
+### 🧊 Modelos 3D open source, por hobby
+
+Nas horas vagas modelo em 3D. Tudo o que sai daí vira pack gratuito em domínio público (CC0): 12 packs low poly, de prédios de cidade brasileira e fauna ameaçada a carros de rali e monumentos. Os arquivos e os scripts que geram cada modelo ficam abertos no GitHub, e o download também está no [itch.io](https://kkyqr.itch.io). A lista completa está [mais abaixo](#-assets-3d-low-poly).
 
 ## Projetos
 
-### 🧊 [Assets 3D low poly no itch.io](https://kkyqr.itch.io)
+### 📐 [Português Técnico Controlado](https://github.com/kayquer/portugues-tecnico-controlado)
+
+Reescreve texto técnico em PT-BR para ter uma leitura só. Inspirada no ASD-STE100, com 9 regras próprias, 3 níveis de rigor e um modo bilíngue EN/PT que confere se as duas versões dizem a mesma coisa.
+
+<a href="https://github.com/kayquer/portugues-tecnico-controlado"><img src="./assets/readme/ptc.svg" width="100%" alt="Tabela de violações de um runbook: PTC-1 'deve-se verificar' vira 'verifique', PTC-4 'Realize a validação' vira 'Valide', PTC-7 '1.5 GB' vira '1,5 GB', PTC-8 'micro-serviços' vira 'microsserviços'. Medido: 12,3 para 7,5 palavras por frase"></a>
+
+Serve para tutorial, documentação, runbook e procedimento. → [Página de instalação](https://kayquer.github.io/portugues-tecnico-controlado/) (Claude Code, Claude.ai, Cursor, Codex, Gemini CLI, ChatGPT e Perplexity)
+
+### 💧 [Guardião da Água](https://github.com/kayquer/guardiao_da_agua_js)
+
+<a href="https://kayquer.github.io/guardiao_da_agua_js/"><img src="https://raw.githubusercontent.com/kayquer/guardiao_da_agua_js/HEAD/docs/media/cidade.webp" width="100%" alt="Cidade do Guardião da Água com bairros, reservatório, estação de tratamento e parque eólico"></a>
+
+Jogo educativo de construção de cidade sobre recursos hídricos, para o 6º ano. O estudante governa a cidade e aprende de onde vem a água, por que ela falta ou fica poluída e como cada escolha afeta rios e nascentes. Pesquisa de mestrado na Unesp, feito em JavaScript com Babylon.js.
+
+**[▶ Jogar no navegador](https://kayquer.github.io/guardiao_da_agua_js/)**, sem instalar nada.
+
+### 🧊 Assets 3D low poly
 
 <a href="https://kkyqr.itch.io"><img src="./assets/readme/itch-kkyqr.png" width="100%" alt="Banner do perfil kkyqr no itch.io: caixa d'água, casa térrea, ipê-amarelo, lobo-guará, carro de rali, piloto, placa de curva e roda low poly"></a>
 
-Nove packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso livre, inclusive comercial, sem precisar de crédito. O download no itch é gratuito e a doação é opcional. O código e os scripts do Blender ficam no GitHub.
+Doze packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso livre, inclusive comercial, sem precisar de crédito. O download no itch.io é gratuito e a doação é opcional. Cada repositório tem README em português e em inglês.
 
 | Pack | O que tem | itch.io | GitHub | Vídeo |
 |---|---|---|---|---|
@@ -20,17 +42,12 @@ Nove packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso livr
 | Threatened Fauna | 435 espécies do Livro Vermelho da fauna ameaçada | [baixar](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit) | [repo](https://github.com/kayquer/kit-fauna-ameacada-lowpoly) | [▶️ ver](https://www.youtube.com/watch?v=-u2Lek6Usvs) |
 | Rally Fleet 64 | 89 carros de rali com visual de console de 64 bits | [baixar](https://kkyqr.itch.io/scitizia-rally-fleet-64) | [repo](https://github.com/kayquer/scitizia-frota-64) | [▶️ ver](https://www.youtube.com/watch?v=G-UUvOGup1g) |
 | Rally People | 55 personagens com esqueleto e 10 animações | [baixar](https://kkyqr.itch.io/scitizia-people) | [repo](https://github.com/kayquer/scitizia-pessoas-64) | [▶️ ver](https://www.youtube.com/watch?v=Bqv8QLAiDzU) |
-| Rally Props 64 | 142 props de rali, 69 quebráveis | [baixar](https://kkyqr.itch.io/scitizia-props-64) | [repo](https://github.com/kayquer/scitizia-props-64) | [▶️ ver](https://www.youtube.com/watch?v=5mKvgGSDqMs) |
+| Rally Props 64 | 156 props de rali e de cidade, com pedaços pré-fraturados | [baixar](https://kkyqr.itch.io/scitizia-props-64) | [repo](https://github.com/kayquer/scitizia-props-64) | [▶️ ver](https://www.youtube.com/watch?v=5mKvgGSDqMs) |
 | Wheels 64 | 39 rodas, 36 pneus e 39 conjuntos montados | [baixar](https://kkyqr.itch.io/scitizia-wheels-64) | [repo](https://github.com/kayquer/scitizia-rodas-64) | [▶️ ver](https://www.youtube.com/watch?v=1N9vVgjuItI) |
+| Town 64 | 63 prédios, lojas, concessionárias e peças de parque de apoio | [baixar](https://kkyqr.itch.io/scitizia-town-64) | [repo](https://github.com/kayquer/scitizia-cidade-64) | — |
+| Nature 64 | 57 árvores, pedras, sítio, vilarejo, pontes e pórticos | [baixar](https://kkyqr.itch.io/scitizia-nature-64) | [repo](https://github.com/kayquer/scitizia-natureza-64) | — |
+| Parts 64 | 190 peças de carro, do original de fábrica à preparação de rali | [baixar](https://kkyqr.itch.io/scitizia-parts-64) | [repo](https://github.com/kayquer/scitizia-pecas-64) | — |
 | Landmarks 64 | 17 monumentos do Brasil, das cinco regiões | [baixar](https://kkyqr.itch.io/scitizia-landmarks-64) | [repo](https://github.com/kayquer/scitizia-monumentos-64) | — |
-
-### 📐 [Português Técnico Controlado](https://github.com/kayquer/portugues-tecnico-controlado)
-
-Reescreve texto técnico em PT-BR para ter uma leitura só. Inspirada no ASD-STE100, com 9 regras próprias, 3 níveis de rigor e um modo bilíngue EN/PT que confere se as duas versões dizem a mesma coisa.
-
-<a href="https://github.com/kayquer/portugues-tecnico-controlado"><img src="./assets/readme/ptc.svg" width="100%" alt="Tabela de violações de um runbook: PTC-1 'deve-se verificar' vira 'verifique', PTC-4 'Realize a validação' vira 'Valide', PTC-7 '1.5 GB' vira '1,5 GB', PTC-8 'micro-serviços' vira 'microsserviços'. Medido: 12,3 para 7,5 palavras por frase"></a>
-
-Serve para tutorial, documentação, runbook e procedimento. → [Página de instalação](https://kayquer.github.io/portugues-tecnico-controlado/) (Claude Code, Claude.ai, Cursor, Codex, Gemini CLI, ChatGPT e Perplexity)
 
 ### 📚 [Citações ABNT](https://github.com/kayquer/citacoes-abnt-skill)
 
@@ -46,14 +63,6 @@ claude plugin install citacoes-abnt@citacoes-abnt-skill
 ```
 
 → [Regras de cada universidade](https://kayquer.github.io/citacoes-abnt-skill/) · [Normas ABNT vigentes em 2026](https://kayquer.github.io/citacoes-abnt-skill/normas-abnt-vigentes.html)
-
-### 💧 [Guardião da Água](https://github.com/kayquer/guardiao_da_agua_js)
-
-<a href="https://kayquer.github.io/guardiao_da_agua_js/"><img src="https://raw.githubusercontent.com/kayquer/guardiao_da_agua_js/HEAD/docs/media/cidade.webp" width="100%" alt="Cidade do Guardião da Água com bairros, reservatório, estação de tratamento e parque eólico"></a>
-
-Jogo educativo de construção de cidade sobre recursos hídricos, para o 6º ano. O estudante governa a cidade e aprende de onde vem a água, por que ela falta ou fica poluída e como cada escolha afeta rios e nascentes. Pesquisa de mestrado na Unesp, feito em JavaScript com Babylon.js.
-
-**[▶ Jogar no navegador](https://kayquer.github.io/guardiao_da_agua_js/)**, sem instalar nada.
 
 ### ✂️ [deai-text](https://github.com/kayquer/deai-text)
 
