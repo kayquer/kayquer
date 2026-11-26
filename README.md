@@ -10,7 +10,7 @@ Fora do trabalho, escrevo skills para o Claude Code que revisam texto em portugu
 
 <a href="https://kkyqr.itch.io"><img src="./assets/readme/itch-kkyqr.png" width="100%" alt="Banner do perfil kkyqr no itch.io: caixa d'água, casa térrea, ipê-amarelo, lobo-guará, carro de rali, piloto, placa de curva e roda low poly"></a>
 
-Oito packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso livre, inclusive comercial, sem precisar de crédito. O download no itch é gratuito e a doação é opcional. O código e os scripts do Blender ficam no GitHub.
+Nove packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso livre, inclusive comercial, sem precisar de crédito. O download no itch é gratuito e a doação é opcional. O código e os scripts do Blender ficam no GitHub.
 
 | Pack | O que tem | itch.io | GitHub | Vídeo |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ Oito packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso livr
 | Rally People | 55 personagens com esqueleto e 10 animações | [baixar](https://kkyqr.itch.io/scitizia-people) | [repo](https://github.com/kayquer/scitizia-pessoas-64) | [▶️ ver](https://www.youtube.com/watch?v=Bqv8QLAiDzU) |
 | Rally Props 64 | 142 props de rali, 69 quebráveis | [baixar](https://kkyqr.itch.io/scitizia-props-64) | [repo](https://github.com/kayquer/scitizia-props-64) | [▶️ ver](https://www.youtube.com/watch?v=5mKvgGSDqMs) |
 | Wheels 64 | 39 rodas, 36 pneus e 39 conjuntos montados | [baixar](https://kkyqr.itch.io/scitizia-wheels-64) | [repo](https://github.com/kayquer/scitizia-rodas-64) | [▶️ ver](https://www.youtube.com/watch?v=1N9vVgjuItI) |
+| Landmarks 64 | 17 monumentos do Brasil, das cinco regiões | [baixar](https://kkyqr.itch.io/scitizia-landmarks-64) | [repo](https://github.com/kayquer/scitizia-monumentos-64) | — |
 
 ### 📐 [Português Técnico Controlado](https://github.com/kayquer/portugues-tecnico-controlado)
 
