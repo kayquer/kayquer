@@ -82,6 +82,7 @@ São 12 packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso l
 | Nature 64 | 57 árvores, pedras, sítio, vilarejo, pontes e pórticos | [baixar](https://kkyqr.itch.io/scitizia-nature-64) | [repo](https://github.com/kayquer/scitizia-natureza-64) | — |
 | Parts 64 | 190 peças de carro, do original de fábrica à preparação de rali | [baixar](https://kkyqr.itch.io/scitizia-parts-64) | [repo](https://github.com/kayquer/scitizia-pecas-64) | — |
 | Brazil Landmarks | 31 monumentos do Brasil, pelo menos seis por região | [baixar](https://kkyqr.itch.io/scitizia-landmarks-64) | [repo](https://github.com/kayquer/scitizia-monumentos-64) | — |
+| Brazil Farm | 34 máquinas e instalações do agro: cana, grãos, gado, café, aviação agrícola e beira de estrada | [baixar](https://kkyqr.itch.io/scitizia-agro-64) | [repo](https://github.com/kayquer/scitizia-agro-64) | — |
 
 ## 🛠️ Stack
 
