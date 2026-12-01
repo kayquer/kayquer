@@ -66,7 +66,7 @@ O jogo clássico implementado em C.
 
 <a href="https://kkyqr.itch.io"><img src="./assets/readme/itch-kkyqr.png" width="100%" alt="Banner do perfil kkyqr no itch.io: caixa d'água, casa térrea, ipê-amarelo, lobo-guará, carro de rali, piloto, placa de curva e roda low poly"></a>
 
-São 12 packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso livre, inclusive comercial, sem precisar de crédito. Os arquivos e os scripts que geram cada modelo ficam abertos no GitHub. O download no itch.io é gratuito e a doação é opcional. Cada repositório tem README em português e em inglês.
+São 13 packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso livre, inclusive comercial, sem precisar de crédito. Os arquivos e os scripts que geram cada modelo ficam abertos no GitHub. O download no itch.io é gratuito e a doação é opcional. Cada repositório tem README em português e em inglês.
 
 | Pack | O que tem | itch.io | GitHub | Vídeo |
 |---|---|---|---|---|
