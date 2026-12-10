@@ -1,96 +1,96 @@
-# Kayque 👋
+<img src="./assets/readme/hero.gif" width="100%" alt="Kayque Rotondo: Code, AI, Leadership and 3D. Low poly scenes in turn: a desk with code on the monitor, a neural network next to a reviewed page, a team climbing a hill toward a flag, and a 3D tree with an axis gizmo">
 
-🇧🇷 Português · **🇬🇧 [Read in English](README.en.md)**
+<p align="center">🇺🇸 English · <b>🇧🇷 <a href="README.pt-BR.md">Leia em português</a></b></p>
 
-## Resumo
+## About
 
-Escrevo código desde 2002, quando tinha 11 anos, e trabalho com isso desde 2013. Sou **Gerente de Tecnologia da Informação** na ImobiBrasil desde 2018. Lá cuido do CRM imobiliário de ponta a ponta: backend em PHP, TypeScript e MySQL, app em Flutter e a infraestrutura com CI/CD.
+I've been writing code since 2002, when I was 11, and I've worked with it since 2013. I've been the **IT Manager** at ImobiBrasil since 2018. There I run the real estate CRM end to end: the PHP, TypeScript and MySQL backend, the Flutter app and the infrastructure with CI/CD.
 
-Fora do trabalho, escrevo skills para o Claude Code que revisam texto em português e conferem citações ABNT. Também desenvolvo jogos educativos sobre o uso consciente dos recursos naturais e sobre a cultura brasileira. O primeiro, o [Guardião da Água](https://github.com/kayquer/guardiao_da_agua_js), é sobre recursos hídricos. Desenvolvi o jogo para o mestrado profissional em Geografia da minha esposa, Claudia, na Unesp.
+Outside work, I write Claude Code skills that review Portuguese text and check ABNT citations (the Brazilian academic citation standard). I also make educational games about the conscious use of natural resources and about Brazilian culture. The first one, [Guardião da Água](https://github.com/kayquer/guardiao_da_agua_js) (Water Guardian), is about water resources. I built it for my wife Claudia's professional master's degree in Geography at Unesp.
 
-Nas horas vagas modelo em 3D e publico tudo em domínio público (CC0). Já são 12 packs low poly, com prédios de cidade brasileira, animais ameaçados de extinção, carros de rali e monumentos. A lista completa está [mais abaixo](#-assets-3d-low-poly).
+In my spare time I do 3D modeling and release everything into the public domain (CC0). There are 13 low poly packs so far, with Brazilian town buildings, endangered animals, rally cars and landmarks. The full list is [further down](#-low-poly-3d-assets).
 
-## Projetos
+## Projects
 
 ### 📐 [Português Técnico Controlado](https://github.com/kayquer/portugues-tecnico-controlado)
 
-Reescreve texto técnico em PT-BR para ter uma leitura só. Inspirada no ASD-STE100, com 9 regras próprias, 3 níveis de rigor e um modo bilíngue EN/PT que confere se as duas versões dizem a mesma coisa.
+Rewrites technical text in Brazilian Portuguese so it can only be read one way. Inspired by ASD-STE100, with 9 rules of its own, 3 strictness levels and a bilingual EN/PT mode that checks whether both versions say the same thing.
 
-<a href="https://github.com/kayquer/portugues-tecnico-controlado"><img src="./assets/readme/ptc.svg" width="100%" alt="Tabela de violações de um runbook: PTC-1 'deve-se verificar' vira 'verifique', PTC-4 'Realize a validação' vira 'Valide', PTC-7 '1.5 GB' vira '1,5 GB', PTC-8 'micro-serviços' vira 'microsserviços'. Medido: 12,3 para 7,5 palavras por frase"></a>
+<a href="https://github.com/kayquer/portugues-tecnico-controlado"><img src="./assets/readme/ptc.svg" width="100%" alt="Violation table for a runbook: PTC-1 'deve-se verificar' becomes 'verifique', PTC-4 'Realize a validação' becomes 'Valide', PTC-7 '1.5 GB' becomes '1,5 GB', PTC-8 'micro-serviços' becomes 'microsserviços'. Measured: 12.3 down to 7.5 words per sentence"></a>
 
-Serve para tutorial, documentação, runbook e procedimento. → [Página de instalação](https://kayquer.github.io/portugues-tecnico-controlado/) (Claude Code, Claude.ai, Cursor, Codex, Gemini CLI, ChatGPT e Perplexity)
+Made for tutorials, documentation, runbooks and procedures. → [Install page](https://kayquer.github.io/portugues-tecnico-controlado/) (Claude Code, Claude.ai, Cursor, Codex, Gemini CLI, ChatGPT and Perplexity)
 
 ### 📚 [Citações ABNT](https://github.com/kayquer/citacoes-abnt-skill)
 
-Confere se as referências de um TCC, artigo ou tese existem de fato e aplica a ABNT vigente com as regras do manual da universidade. Cada obra é procurada em cinco bases abertas (Crossref, OpenAlex, Semantic Scholar, Open Library e Google Books). Só passa como verificada a obra que aparece em pelo menos duas delas. Referência inventada por IA, título real com autor trocado e DOI de outra obra aparecem separados.
+Checks whether the references in a thesis, paper or dissertation actually exist and applies the current ABNT standard with the rules of the university's own manual. Each work is looked up in five open databases (Crossref, OpenAlex, Semantic Scholar, Open Library and Google Books). A work only passes as verified if it shows up in at least two of them. References made up by AI, real titles with the wrong author and DOIs that belong to another work are reported separately.
 
-<a href="https://github.com/kayquer/citacoes-abnt-skill"><img src="./assets/readme/citacoes-abnt.svg" width="100%" alt="Saída do checador: Deep learning e Pedagogia do oprimido verificadas em duas bases; Attention is all you need atribuído a Souza e Pereira marcado como quimera; um artigo sobre redes neurais quânticas na safra de café não encontrado em nenhuma base; embaixo, (SILVA, 2020, s.p.) corrigido para (Silva, 2020) pela NBR 10520:2023"></a>
+<a href="https://github.com/kayquer/citacoes-abnt-skill"><img src="./assets/readme/citacoes-abnt.svg" width="100%" alt="Checker output: Deep learning and Pedagogia do oprimido verified in two databases; Attention is all you need attributed to Souza and Pereira flagged as a chimera; a paper on quantum neural networks in the coffee harvest not found in any database; below, (SILVA, 2020, s.p.) corrected to (Silva, 2020) under NBR 10520:2023"></a>
 
-Formata pela NBR 6023:2025, 10520:2023 e 14724:2024. Traz os perfis de 50 instituições, entre elas USP, Unicamp, UFMG, UFRJ, institutos federais e Fatec, cada um com o link do manual oficial consultado. Também gera o modelo Word da instituição e exporta a bibliografia em BibTeX, RIS e CSL-JSON.
+Formats according to NBR 6023:2025, 10520:2023 and 14724:2024. Ships profiles for 50 institutions, including USP, Unicamp, UFMG, UFRJ, the federal institutes and Fatec, each with a link to the official manual it was based on. It also generates the institution's Word template and exports the bibliography as BibTeX, RIS and CSL-JSON.
 
 ```bash
 claude plugin marketplace add kayquer/citacoes-abnt-skill
 claude plugin install citacoes-abnt@citacoes-abnt-skill
 ```
 
-→ [Regras de cada universidade](https://kayquer.github.io/citacoes-abnt-skill/) · [Normas ABNT vigentes em 2026](https://kayquer.github.io/citacoes-abnt-skill/normas-abnt-vigentes.html)
+→ [Rules for each university](https://kayquer.github.io/citacoes-abnt-skill/) · [ABNT standards in force in 2026](https://kayquer.github.io/citacoes-abnt-skill/normas-abnt-vigentes.html)
 
 ### ✂️ [deai-text](https://github.com/kayquer/deai-text)
 
-Remove padrões de texto de IA. Cada trecho marcado sai com o ID da regra, a skill reescreve e depois faz uma segunda passada na reescrita.
+Removes AI writing patterns. Every flagged passage comes with its rule ID, the skill rewrites it and then does a second pass over the rewrite.
 
-<a href="https://github.com/kayquer/deai-text"><img src="./assets/readme/deai-text.svg" width="100%" alt="Antes e depois do deai-text: 'possui' e o gerúndio final 'garantindo mais segurança nas transações' são marcados pelas regras AI-9 e AI-10; a reescrita diz que os dados do cartão não passam mais pelo servidor"></a>
+<a href="https://github.com/kayquer/deai-text"><img src="./assets/readme/deai-text.svg" width="100%" alt="deai-text before and after: 'possui' and the trailing gerund 'garantindo mais segurança nas transações' are flagged by rules AI-9 and AI-10; the rewrite says the card data no longer goes through the server"></a>
 
-O catálogo em português é próprio, não tradução do inglês: pega o gerúndio final, o `possui` no lugar de `tem` e decalques como `alavancar`. A suíte de regressão testa também o que **não** deve ser marcado.
+The Portuguese catalog is written from scratch, not translated from English: it catches the trailing gerund, `possui` used instead of `tem` and calques like `alavancar`. The regression suite also tests what should **not** be flagged.
 
 ```bash
 claude plugin marketplace add kayquer/deai-text
 claude plugin install deai-text
 ```
 
-Também funciona como system prompt em qualquer outro LLM.
+It also works as a system prompt in any other LLM.
 
 ### 💧 [Guardião da Água](https://github.com/kayquer/guardiao_da_agua_js)
 
-<a href="https://kayquer.github.io/guardiao_da_agua_js/"><img src="https://raw.githubusercontent.com/kayquer/guardiao_da_agua_js/HEAD/docs/media/cidade.webp" width="100%" alt="Cidade do Guardião da Água com bairros, reservatório, estação de tratamento e parque eólico"></a>
+<a href="https://kayquer.github.io/guardiao_da_agua_js/"><img src="https://raw.githubusercontent.com/kayquer/guardiao_da_agua_js/HEAD/docs/media/cidade.webp" width="100%" alt="Guardião da Água town with neighborhoods, a reservoir, a water treatment plant and a wind farm"></a>
 
-Jogo educativo de construção de cidade sobre recursos hídricos, para o 6º ano. O estudante governa a cidade e aprende de onde vem a água, por que ela falta ou fica poluída e como cada escolha afeta rios e nascentes. Faz parte da pesquisa de mestrado da Claudia na Unesp. Eu desenvolvi o jogo, em JavaScript com Babylon.js.
+An educational city-building game about water resources for 6th graders. Students run the town and learn where water comes from, why it runs short or gets polluted and how each choice affects rivers and springs. It is part of Claudia's master's research at Unesp. I built the game, in JavaScript with Babylon.js.
 
-**[▶ Jogar no navegador](https://kayquer.github.io/guardiao_da_agua_js/)**, sem instalar nada.
+**[▶ Play in the browser](https://kayquer.github.io/guardiao_da_agua_js/)**, nothing to install.
 
 ### ⚔️ [Batalha Naval](https://github.com/kayquer/batalha-naval)
 
-O jogo clássico implementado em C.
+The classic Battleship game written in C.
 
-### 🧊 Assets 3D low poly
+### 🧊 Low poly 3D assets
 
-<a href="https://kkyqr.itch.io"><img src="./assets/readme/itch-kkyqr.png" width="100%" alt="Banner do perfil kkyqr no itch.io: caixa d'água, casa térrea, ipê-amarelo, lobo-guará, carro de rali, piloto, placa de curva e roda low poly"></a>
+<a href="https://kkyqr.itch.io"><img src="./assets/readme/itch-kkyqr.png" width="100%" alt="kkyqr profile banner: low poly water tower, single-storey house, yellow ipê tree, maned wolf, rally car, driver, curve sign and wheel"></a>
 
-São 13 packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso livre, inclusive comercial, sem precisar de crédito. Os arquivos e os scripts que geram cada modelo ficam abertos no GitHub. O download no itch.io é gratuito e a doação é opcional. Cada repositório tem README em português e em inglês.
+13 packs of 3D models in glTF/GLB, all in the public domain (CC0): free to use, commercial use included, no credit required. The files and the scripts that generate each model are open on GitHub. Downloads on itch.io are free and donations are optional. Every repository has a README in Portuguese and in English.
 
-| Pack | O que tem | itch.io | GitHub | Vídeo |
-|---|---|---|---|---|
-| City Kit | 129 modelos para city builder: prédios, ruas e terreno modulares, veículos | [baixar](https://kkyqr.itch.io/low-poly-city-kit) | [repo](https://github.com/kayquer/kit-cidade-lowpoly) | [▶️ ver](https://www.youtube.com/watch?v=o9hur_gAZ-k) |
-| Brazil Buildings | 45 prédios com cara de cidade brasileira | [baixar](https://kkyqr.itch.io/low-poly-brazil-buildings-kit) | [repo](https://github.com/kayquer/kit-predios-brasil-lowpoly) | [▶️ ver](https://www.youtube.com/watch?v=HUA-u5IVFIA) |
-| Brazil Props | 100 props de natureza, rua, rio e poluição | [baixar](https://kkyqr.itch.io/low-poly-brazil-props-kit) | [repo](https://github.com/kayquer/kit-props-brasil-lowpoly) | [▶️ ver](https://www.youtube.com/watch?v=QNr0wf4MUew) |
-| Threatened Fauna | 435 espécies do Livro Vermelho da fauna ameaçada | [baixar](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit) | [repo](https://github.com/kayquer/kit-fauna-ameacada-lowpoly) | [▶️ ver](https://www.youtube.com/watch?v=-u2Lek6Usvs) |
-| Rally Fleet 64 | 89 carros de rali com visual de console de 64 bits | [baixar](https://kkyqr.itch.io/scitizia-rally-fleet-64) | [repo](https://github.com/kayquer/scitizia-frota-64) | [▶️ ver](https://www.youtube.com/watch?v=G-UUvOGup1g) |
-| Rally People | 55 personagens com esqueleto e 10 animações | [baixar](https://kkyqr.itch.io/scitizia-people) | [repo](https://github.com/kayquer/scitizia-pessoas-64) | [▶️ ver](https://www.youtube.com/watch?v=Bqv8QLAiDzU) |
-| Rally Props 64 | 156 props de rali e de cidade, com pedaços pré-fraturados | [baixar](https://kkyqr.itch.io/scitizia-props-64) | [repo](https://github.com/kayquer/scitizia-props-64) | [▶️ ver](https://www.youtube.com/watch?v=5mKvgGSDqMs) |
-| Wheels 64 | 39 rodas, 36 pneus e 39 conjuntos montados | [baixar](https://kkyqr.itch.io/scitizia-wheels-64) | [repo](https://github.com/kayquer/scitizia-rodas-64) | [▶️ ver](https://www.youtube.com/watch?v=1N9vVgjuItI) |
-| Town 64 | 63 prédios, lojas, concessionárias e peças de parque de apoio | [baixar](https://kkyqr.itch.io/scitizia-town-64) | [repo](https://github.com/kayquer/scitizia-cidade-64) | — |
-| Nature 64 | 57 árvores, pedras, sítio, vilarejo, pontes e pórticos | [baixar](https://kkyqr.itch.io/scitizia-nature-64) | [repo](https://github.com/kayquer/scitizia-natureza-64) | — |
-| Parts 64 | 190 peças de carro, do original de fábrica à preparação de rali | [baixar](https://kkyqr.itch.io/scitizia-parts-64) | [repo](https://github.com/kayquer/scitizia-pecas-64) | — |
-| Brazil Landmarks | 31 monumentos do Brasil, pelo menos seis por região | [baixar](https://kkyqr.itch.io/scitizia-landmarks-64) | [repo](https://github.com/kayquer/scitizia-monumentos-64) | — |
-| Brazil Farm | 34 máquinas e instalações do agro: cana, grãos, gado, café, aviação agrícola e beira de estrada | [baixar](https://kkyqr.itch.io/scitizia-agro-64) | [repo](https://github.com/kayquer/scitizia-agro-64) | — |
+| Pack | What's inside | Links |
+|---|---|---|
+| City Kit | 207 city builder models: buildings, modular roads and terrain, vehicles | [download](https://kkyqr.itch.io/low-poly-city-kit) · [repo](https://github.com/kayquer/kit-cidade-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=o9hur_gAZ-k) |
+| Brazil Buildings | 45 buildings with the look of a Brazilian town | [download](https://kkyqr.itch.io/low-poly-brazil-buildings-kit) · [repo](https://github.com/kayquer/kit-predios-brasil-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=HUA-u5IVFIA) |
+| Brazil Props | 100 nature, street, river and pollution props | [download](https://kkyqr.itch.io/low-poly-brazil-props-kit) · [repo](https://github.com/kayquer/kit-props-brasil-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=QNr0wf4MUew) |
+| Threatened Fauna | 435 species from Brazil's Red Book of threatened fauna | [download](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit) · [repo](https://github.com/kayquer/kit-fauna-ameacada-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=-u2Lek6Usvs) |
+| Rally Fleet 64 | 89 rally cars with a 64-bit console look | [download](https://kkyqr.itch.io/scitizia-rally-fleet-64) · [repo](https://github.com/kayquer/scitizia-frota-64) · [▶️ watch](https://www.youtube.com/watch?v=G-UUvOGup1g) |
+| Rally People | 55 rigged characters with 10 animations | [download](https://kkyqr.itch.io/scitizia-people) · [repo](https://github.com/kayquer/scitizia-pessoas-64) · [▶️ watch](https://www.youtube.com/watch?v=Bqv8QLAiDzU) |
+| Rally Props 64 | 156 rally and town props, with pre-fractured pieces | [download](https://kkyqr.itch.io/scitizia-props-64) · [repo](https://github.com/kayquer/scitizia-props-64) · [▶️ watch](https://www.youtube.com/watch?v=5mKvgGSDqMs) |
+| Wheels 64 | 39 wheels, 36 tires and 39 assembled sets | [download](https://kkyqr.itch.io/scitizia-wheels-64) · [repo](https://github.com/kayquer/scitizia-rodas-64) · [▶️ watch](https://www.youtube.com/watch?v=1N9vVgjuItI) |
+| Town 64 | 63 buildings, shops, car dealerships and service park pieces | [download](https://kkyqr.itch.io/scitizia-town-64) · [repo](https://github.com/kayquer/scitizia-cidade-64) |
+| Nature 64 | 57 trees, rocks, farm buildings, village, bridges and gantries | [download](https://kkyqr.itch.io/scitizia-nature-64) · [repo](https://github.com/kayquer/scitizia-natureza-64) |
+| Parts 64 | 190 car parts, from stock to full rally build | [download](https://kkyqr.itch.io/scitizia-parts-64) · [repo](https://github.com/kayquer/scitizia-pecas-64) |
+| Brazil Landmarks | 31 Brazilian landmarks, at least six per region | [download](https://kkyqr.itch.io/scitizia-landmarks-64) · [repo](https://github.com/kayquer/scitizia-monumentos-64) |
+| Brazil Farm | 34 farm machines and facilities: sugarcane, grain, cattle, coffee, crop dusting and roadside | [download](https://kkyqr.itch.io/scitizia-agro-64) · [repo](https://github.com/kayquer/scitizia-agro-64) |
 
 ## 🛠️ Stack
 
-PHP · MySQL · JavaScript · Flutter · C · HTML e CSS · Cloudflare · Git · Claude Code
+PHP · MySQL · JavaScript · Flutter · C · HTML and CSS · Cloudflare · Git · Claude Code
 
-## 📫 Contato
+## 📫 Contact
 
-Para os projetos, as issues do repositório são o melhor caminho. Para o resto, e-mail ou LinkedIn. Moro em Presidente Prudente, SP.
+For the projects, the repository issues are the best place. For anything else, email or LinkedIn. I live in Presidente Prudente, São Paulo, Brazil.
 
 <div align="center">
   <a href="mailto:kayquerocha@gmail.com" target="_blank">
