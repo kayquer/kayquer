@@ -71,18 +71,18 @@ São 13 packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso l
 | Pack | O que tem | Links |
 |---|---|---|
 | City Kit | 207 modelos para city builder: prédios, ruas e terreno modulares, veículos | [baixar](https://kkyqr.itch.io/low-poly-city-kit) · [repo](https://github.com/kayquer/kit-cidade-lowpoly) · [▶️ ver](https://www.youtube.com/watch?v=o9hur_gAZ-k) |
-| Brazil Buildings | 45 prédios com cara de cidade brasileira | [baixar](https://kkyqr.itch.io/low-poly-brazil-buildings-kit) · [repo](https://github.com/kayquer/kit-predios-brasil-lowpoly) · [▶️ ver](https://www.youtube.com/watch?v=HUA-u5IVFIA) |
-| Brazil Props | 100 props de natureza, rua, rio e poluição | [baixar](https://kkyqr.itch.io/low-poly-brazil-props-kit) · [repo](https://github.com/kayquer/kit-props-brasil-lowpoly) · [▶️ ver](https://www.youtube.com/watch?v=QNr0wf4MUew) |
-| Threatened Fauna | 435 espécies do Livro Vermelho da fauna ameaçada | [baixar](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit) · [repo](https://github.com/kayquer/kit-fauna-ameacada-lowpoly) · [▶️ ver](https://www.youtube.com/watch?v=-u2Lek6Usvs) |
+| Brazil Buildings | 60 prédios com cara de cidade brasileira | [baixar](https://kkyqr.itch.io/low-poly-brazil-buildings-kit) · [repo](https://github.com/kayquer/kit-predios-brasil-lowpoly) · [▶️ ver](https://www.youtube.com/watch?v=HUA-u5IVFIA) |
+| Brazil Props | 121 props de natureza, rua, rio e poluição | [baixar](https://kkyqr.itch.io/low-poly-brazil-props-kit) · [repo](https://github.com/kayquer/kit-props-brasil-lowpoly) · [▶️ ver](https://www.youtube.com/watch?v=QNr0wf4MUew) |
+| Threatened Fauna | 450 espécies do Livro Vermelho da fauna ameaçada | [baixar](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit) · [repo](https://github.com/kayquer/kit-fauna-ameacada-lowpoly) · [▶️ ver](https://www.youtube.com/watch?v=-u2Lek6Usvs) |
 | Rally Fleet 64 | 89 carros de rali com visual de console de 64 bits | [baixar](https://kkyqr.itch.io/scitizia-rally-fleet-64) · [repo](https://github.com/kayquer/scitizia-frota-64) · [▶️ ver](https://www.youtube.com/watch?v=G-UUvOGup1g) |
 | Rally People | 55 personagens com esqueleto e 10 animações | [baixar](https://kkyqr.itch.io/scitizia-people) · [repo](https://github.com/kayquer/scitizia-pessoas-64) · [▶️ ver](https://www.youtube.com/watch?v=Bqv8QLAiDzU) |
-| Rally Props 64 | 156 props de rali e de cidade, com pedaços pré-fraturados | [baixar](https://kkyqr.itch.io/scitizia-props-64) · [repo](https://github.com/kayquer/scitizia-props-64) · [▶️ ver](https://www.youtube.com/watch?v=5mKvgGSDqMs) |
+| Rally Props 64 | 166 props de rali e de cidade, com pedaços pré-fraturados | [baixar](https://kkyqr.itch.io/scitizia-props-64) · [repo](https://github.com/kayquer/scitizia-props-64) · [▶️ ver](https://www.youtube.com/watch?v=5mKvgGSDqMs) |
 | Wheels 64 | 39 rodas, 36 pneus e 39 conjuntos montados | [baixar](https://kkyqr.itch.io/scitizia-wheels-64) · [repo](https://github.com/kayquer/scitizia-rodas-64) · [▶️ ver](https://www.youtube.com/watch?v=1N9vVgjuItI) |
-| Town 64 | 63 prédios, lojas, concessionárias e peças de parque de apoio | [baixar](https://kkyqr.itch.io/scitizia-town-64) · [repo](https://github.com/kayquer/scitizia-cidade-64) |
-| Nature 64 | 57 árvores, pedras, sítio, vilarejo, pontes e pórticos | [baixar](https://kkyqr.itch.io/scitizia-nature-64) · [repo](https://github.com/kayquer/scitizia-natureza-64) |
+| Town 64 | 71 prédios, lojas, concessionárias, parque de apoio e cidade do interior | [baixar](https://kkyqr.itch.io/scitizia-town-64) · [repo](https://github.com/kayquer/scitizia-cidade-64) |
+| Nature 64 | 65 árvores, pedras, sítio, vilarejo, pontes, pórticos e paisagem brasileira | [baixar](https://kkyqr.itch.io/scitizia-nature-64) · [repo](https://github.com/kayquer/scitizia-natureza-64) |
 | Parts 64 | 190 peças de carro, do original de fábrica à preparação de rali | [baixar](https://kkyqr.itch.io/scitizia-parts-64) · [repo](https://github.com/kayquer/scitizia-pecas-64) |
-| Brazil Landmarks | 31 monumentos do Brasil, pelo menos seis por região | [baixar](https://kkyqr.itch.io/scitizia-landmarks-64) · [repo](https://github.com/kayquer/scitizia-monumentos-64) |
-| Brazil Farm | 34 máquinas e instalações do agro: cana, grãos, gado, café, aviação agrícola e beira de estrada | [baixar](https://kkyqr.itch.io/scitizia-agro-64) · [repo](https://github.com/kayquer/scitizia-agro-64) |
+| Brazil Landmarks | 40 monumentos do Brasil, oito por região | [baixar](https://kkyqr.itch.io/scitizia-landmarks-64) · [repo](https://github.com/kayquer/scitizia-monumentos-64) |
+| Brazil Farm | 46 máquinas e instalações do agro: cana, grãos, gado, café, aviação agrícola, beira de estrada e sítio | [baixar](https://kkyqr.itch.io/scitizia-agro-64) · [repo](https://github.com/kayquer/scitizia-agro-64) |
 
 ## 🛠️ Stack
 

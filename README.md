@@ -71,18 +71,18 @@ The classic Battleship game written in C.
 | Pack | What's inside | Links |
 |---|---|---|
 | City Kit | 207 city builder models: buildings, modular roads and terrain, vehicles | [download](https://kkyqr.itch.io/low-poly-city-kit) · [repo](https://github.com/kayquer/kit-cidade-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=o9hur_gAZ-k) |
-| Brazil Buildings | 45 buildings with the look of a Brazilian town | [download](https://kkyqr.itch.io/low-poly-brazil-buildings-kit) · [repo](https://github.com/kayquer/kit-predios-brasil-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=HUA-u5IVFIA) |
-| Brazil Props | 100 nature, street, river and pollution props | [download](https://kkyqr.itch.io/low-poly-brazil-props-kit) · [repo](https://github.com/kayquer/kit-props-brasil-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=QNr0wf4MUew) |
-| Threatened Fauna | 435 species from Brazil's Red Book of threatened fauna | [download](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit) · [repo](https://github.com/kayquer/kit-fauna-ameacada-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=-u2Lek6Usvs) |
+| Brazil Buildings | 60 buildings with the look of a Brazilian town | [download](https://kkyqr.itch.io/low-poly-brazil-buildings-kit) · [repo](https://github.com/kayquer/kit-predios-brasil-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=HUA-u5IVFIA) |
+| Brazil Props | 121 nature, street, river and pollution props | [download](https://kkyqr.itch.io/low-poly-brazil-props-kit) · [repo](https://github.com/kayquer/kit-props-brasil-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=QNr0wf4MUew) |
+| Threatened Fauna | 450 species from Brazil's Red Book of threatened fauna | [download](https://kkyqr.itch.io/threatened-brazilian-fauna-low-poly-kit) · [repo](https://github.com/kayquer/kit-fauna-ameacada-lowpoly) · [▶️ watch](https://www.youtube.com/watch?v=-u2Lek6Usvs) |
 | Rally Fleet 64 | 89 rally cars with a 64-bit console look | [download](https://kkyqr.itch.io/scitizia-rally-fleet-64) · [repo](https://github.com/kayquer/scitizia-frota-64) · [▶️ watch](https://www.youtube.com/watch?v=G-UUvOGup1g) |
 | Rally People | 55 rigged characters with 10 animations | [download](https://kkyqr.itch.io/scitizia-people) · [repo](https://github.com/kayquer/scitizia-pessoas-64) · [▶️ watch](https://www.youtube.com/watch?v=Bqv8QLAiDzU) |
-| Rally Props 64 | 156 rally and town props, with pre-fractured pieces | [download](https://kkyqr.itch.io/scitizia-props-64) · [repo](https://github.com/kayquer/scitizia-props-64) · [▶️ watch](https://www.youtube.com/watch?v=5mKvgGSDqMs) |
+| Rally Props 64 | 166 rally and town props, with pre-fractured pieces | [download](https://kkyqr.itch.io/scitizia-props-64) · [repo](https://github.com/kayquer/scitizia-props-64) · [▶️ watch](https://www.youtube.com/watch?v=5mKvgGSDqMs) |
 | Wheels 64 | 39 wheels, 36 tires and 39 assembled sets | [download](https://kkyqr.itch.io/scitizia-wheels-64) · [repo](https://github.com/kayquer/scitizia-rodas-64) · [▶️ watch](https://www.youtube.com/watch?v=1N9vVgjuItI) |
-| Town 64 | 63 buildings, shops, car dealerships and service park pieces | [download](https://kkyqr.itch.io/scitizia-town-64) · [repo](https://github.com/kayquer/scitizia-cidade-64) |
-| Nature 64 | 57 trees, rocks, farm buildings, village, bridges and gantries | [download](https://kkyqr.itch.io/scitizia-nature-64) · [repo](https://github.com/kayquer/scitizia-natureza-64) |
+| Town 64 | 71 buildings, shops, car dealerships, service park and country town pieces | [download](https://kkyqr.itch.io/scitizia-town-64) · [repo](https://github.com/kayquer/scitizia-cidade-64) |
+| Nature 64 | 65 trees, rocks, farm buildings, village, bridges, gantries and Brazilian landscape | [download](https://kkyqr.itch.io/scitizia-nature-64) · [repo](https://github.com/kayquer/scitizia-natureza-64) |
 | Parts 64 | 190 car parts, from stock to full rally build | [download](https://kkyqr.itch.io/scitizia-parts-64) · [repo](https://github.com/kayquer/scitizia-pecas-64) |
-| Brazil Landmarks | 31 Brazilian landmarks, at least six per region | [download](https://kkyqr.itch.io/scitizia-landmarks-64) · [repo](https://github.com/kayquer/scitizia-monumentos-64) |
-| Brazil Farm | 34 farm machines and facilities: sugarcane, grain, cattle, coffee, crop dusting and roadside | [download](https://kkyqr.itch.io/scitizia-agro-64) · [repo](https://github.com/kayquer/scitizia-agro-64) |
+| Brazil Landmarks | 40 Brazilian landmarks, eight per region | [download](https://kkyqr.itch.io/scitizia-landmarks-64) · [repo](https://github.com/kayquer/scitizia-monumentos-64) |
+| Brazil Farm | 46 farm machines and facilities: sugarcane, grain, cattle, coffee, crop dusting, roadside and smallholding | [download](https://kkyqr.itch.io/scitizia-agro-64) · [repo](https://github.com/kayquer/scitizia-agro-64) |
 
 ## 🛠️ Stack
 
