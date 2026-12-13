@@ -83,6 +83,7 @@ São 13 packs de modelos 3D em glTF/GLB, todos em domínio público (CC0): uso l
 | Parts 64 | 190 peças de carro, do original de fábrica à preparação de rali | [baixar](https://kkyqr.itch.io/scitizia-parts-64) · [repo](https://github.com/kayquer/scitizia-pecas-64) |
 | Brazil Landmarks | 40 monumentos do Brasil, oito por região | [baixar](https://kkyqr.itch.io/scitizia-landmarks-64) · [repo](https://github.com/kayquer/scitizia-monumentos-64) |
 | Brazil Farm | 46 máquinas e instalações do agro: cana, grãos, gado, café, aviação agrícola, beira de estrada e sítio | [baixar](https://kkyqr.itch.io/scitizia-agro-64) · [repo](https://github.com/kayquer/scitizia-agro-64) |
+| Agribusiness & Agriculture 3D Props | 77 modelos low poly do agronegócio brasileiro: máquinas, lavouras, pecuária, leite, café, cacau, florestas, energia e uma maquete de fazenda | [baixar](https://kkyqr.itch.io/agribusiness-agriculture-3d-props) · [repo](https://github.com/kayquer/agribusiness-agriculture-3d-props) |
 
 ## 🛠️ Stack
 

@@ -83,6 +83,7 @@ The classic Battleship game written in C.
 | Parts 64 | 190 car parts, from stock to full rally build | [download](https://kkyqr.itch.io/scitizia-parts-64) · [repo](https://github.com/kayquer/scitizia-pecas-64) |
 | Brazil Landmarks | 40 Brazilian landmarks, eight per region | [download](https://kkyqr.itch.io/scitizia-landmarks-64) · [repo](https://github.com/kayquer/scitizia-monumentos-64) |
 | Brazil Farm | 46 farm machines and facilities: sugarcane, grain, cattle, coffee, crop dusting, roadside and smallholding | [download](https://kkyqr.itch.io/scitizia-agro-64) · [repo](https://github.com/kayquer/scitizia-agro-64) |
+| Agribusiness & Agriculture 3D Props | 77 low poly Brazilian agribusiness models: machinery, crops, cattle, dairy, coffee, cocoa, forestry, energy and a farm diorama | [download](https://kkyqr.itch.io/agribusiness-agriculture-3d-props) · [repo](https://github.com/kayquer/agribusiness-agriculture-3d-props) |
 
 ## 🛠️ Stack
 
