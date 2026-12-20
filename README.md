@@ -66,7 +66,7 @@ The classic Battleship game written in C.
 
 <a href="https://kkyqr.itch.io"><img src="./assets/readme/itch-kkyqr.png" width="100%" alt="kkyqr profile banner: low poly water tower, single-storey house, yellow ipê tree, maned wolf, rally car, driver, curve sign and wheel"></a>
 
-13 packs of 3D models in glTF/GLB, all in the public domain (CC0): free to use, commercial use included, no credit required. The files and the scripts that generate each model are open on GitHub. Downloads on itch.io are free and donations are optional. Every repository has a README in Portuguese and in English.
+14 packs of 3D models in glTF/GLB. Thirteen are in the public domain (CC0): free to use, commercial use included, no credit required. Flora Brasil is MIT licensed: also free for commercial use, keeping the LICENSE file. The files and the scripts that generate each model are open on GitHub. Downloads on itch.io are free and donations are optional. Every repository has a README in Portuguese and in English.
 
 | Pack | What's inside | Links |
 |---|---|---|
@@ -83,6 +83,7 @@ The classic Battleship game written in C.
 | Car Parts Low Poly 3D Models | 190 car parts, from stock to full rally build | [download](https://kkyqr.itch.io/car-parts-low-poly-3d-models) · [repo](https://github.com/kayquer/car-parts-low-poly-3d-models) · [▶️ watch](https://www.youtube.com/watch?v=x0bccXSbVB0) |
 | Brazil Landmarks Low Poly 3D Models | 40 Brazilian landmarks, eight per region | [download](https://kkyqr.itch.io/brazil-landmarks-low-poly-3d-models) · [repo](https://github.com/kayquer/brazil-landmarks-low-poly-3d-models) · [▶️ watch](https://www.youtube.com/watch?v=vOi3Fbq0D8Y) |
 | Agribusiness & Agriculture 3D Props | 77 low poly Brazilian agribusiness models: machinery, crops, cattle, dairy, coffee, cocoa, forestry, energy and a farm diorama | [download](https://kkyqr.itch.io/agribusiness-agriculture-3d-props) · [repo](https://github.com/kayquer/agribusiness-agriculture-3d-props) · [▶️ watch](https://www.youtube.com/watch?v=EY_uq1p_A3Y) |
+| Flora Brasil | 79 Brazilian plant species, realistic and low poly, 39 landscapes, 395 GLB models and a browser lab with weather and sound (MIT) | [download](https://kkyqr.itch.io/flora-brasil) · [repo](https://github.com/kayquer/flora-brasil) · [▶️ lab](https://kayquer.github.io/flora-brasil/) |
 
 ## 🛠️ Stack
 
